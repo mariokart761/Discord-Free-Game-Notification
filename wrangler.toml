@@ -1,0 +1,10 @@
+name = "steam-free-discord-notifier"
+main = "src/index.ts"
+compatibility_date = "2026-05-27"
+
+[triggers]
+crons = ["0 1,7,13 * * *"]
+
+[[kv_namespaces]]
+binding = "GIVEAWAY_KV"
+id = "70d15373bbbf488c80df2424d2b32927"
